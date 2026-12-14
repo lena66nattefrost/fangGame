@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>pusheenFang</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+    <div id="snow"></div>
+
+    <div id="topBar">
+        <div id="scoreBox">Punkte: 0</div>
+        <button id="soundBtn" type="button">Ton an</button>
+        <div id="livesBox">Leben: 3</div>
+    </div>
+
+    <div id="boostBox" class="hide">2x Punkte!</div>
+
+    <div id="player"></div>
+
+    <div id="startBox" class="screen">
+        <img id="logoImg" src="img/pusheen.png" alt="Pusheen">
+        <h1>Pusheen Fang</h1>
+        <p>
+            Bewege Pusheen mit dem Finger.<br>
+            Geschenk = +1 | Tannenzapfen = +3<br>
+            Stern = 2x Punkte | Kohle = -1 Leben
+        </p>
+        <button id="startBtn" class="mainBtn" type="button">Start</button>
+    </div>
+
+    <div id="endBox" class="screen hide">
+        <img id="endImg" src="img/pusheen.png" alt="Pusheen">
+        <h1>Game Over</h1>
+        <p id="endScore">Deine Punkte: 0</p>
+        <button id="againBtn" class="mainBtn" type="button">Nochmal</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

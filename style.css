@@ -1,0 +1,164 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background: #8c7d70;
+    font-family: "Trebuchet MS", sans-serif;
+    user-select: none;
+}
+
+#game {
+    position: relative;
+    width: 100vw;
+    max-width: 500px;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(180deg, #e3f1f2 0%, #d4eaec 82%, #ffffff 82%, #ffffff 100%);
+    touch-action: none;
+}
+
+#snow {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(5px 5px at 20% 20%, #ffffff 70%, transparent 100%),
+        radial-gradient(6px 6px at 75% 35%, #ffffff 70%, transparent 100%),
+        radial-gradient(4px 4px at 45% 70%, #ffffff 70%, transparent 100%),
+        radial-gradient(5px 5px at 85% 80%, #ffffff 70%, transparent 100%);
+    background-size: 220px 220px;
+    animation: snowMove 6s linear infinite;
+}
+
+@keyframes snowMove {
+    from { background-position: 0 0; }
+    to { background-position: 20px 220px; }
+}
+
+#topBar {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+#scoreBox, #livesBox {
+    background: #fff8fa;
+    color: #7c6d62;
+    border: 3px solid #f7c6d4;
+    padding: 8px 12px;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+#soundBtn {
+    padding: 8px 12px;
+    border: 3px solid #f7c6d4;
+    border-radius: 14px;
+    background: #f5a9be;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#boostBox {
+    position: absolute;
+    top: 68px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    background: #ffe891;
+    color: #7c6d62;
+    border: 3px solid #8c7d70;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+#player {
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    bottom: 20px;
+    left: 185px;
+    background: url("img/pusheen.png") center / contain no-repeat;
+    transition: transform 0.12s;
+}
+
+.bigPop {
+    transform: scale(1.2);
+}
+
+.item {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation: turnItem 2.2s linear infinite;
+}
+
+.donutItem { background-image: url("img/present.png"); }
+.cakeItem { background-image: url("img/cone.png"); }
+.starItem { background-image: url("img/star.png"); }
+.brocItem { background-image: url("img/coal.png"); }
+
+@keyframes turnItem {
+    0% { transform: rotate(-14deg); }
+    50% { transform: rotate(14deg); }
+    100% { transform: rotate(-14deg); }
+}
+
+.screen {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    background: rgba(227, 241, 242, 0.94);
+    color: #7c6d62;
+}
+
+.hide {
+    display: none;
+}
+
+#logoImg, #endImg {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+    margin-bottom: 8px;
+}
+
+h1 {
+    margin: 4px 0 10px 0;
+    color: #7c6d62;
+}
+
+p {
+    line-height: 1.5;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.mainBtn {
+    padding: 14px 32px;
+    font-size: 20px;
+    font-weight: bold;
+    border: 3px solid #8c7d70;
+    border-radius: 16px;
+    background: #f5a9be;
+    color: #fff;
+    cursor: pointer;
+}
+
+/*Ich habe den hintergrund und ein paar Styling Sachen mit KI gemacht. Die Bilder habe ich anhand eines Pinterest inspo Bilds generieren lassen :D*/

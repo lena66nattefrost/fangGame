@@ -227,4 +227,4 @@ function hitLife() {
 startBtn.addEventListener("click", startGame);
 againBtn.addEventListener("click", startGame);
 
-/*auch hier habe ich ein paar mal KI verwendet, für das 2x punkte system und ein paar mal bei algorythmischen Denkfehlern.
+/*auch hier habe ich ein paar mal KI verwendet, für das 2x punkte system und ein paar mal bei algorythmischen Denkfehlern.*/
